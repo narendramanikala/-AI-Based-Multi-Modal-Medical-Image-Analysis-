@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: medscan-ai-multimodal
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHONUTF8
+        value: "1"

@@ -1,0 +1,12 @@
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+python-multipart>=0.0.9
+pillow>=10.3.0
+numpy>=1.26.0
+opencv-python-headless>=4.9.0
+pydicom>=2.4.4
+PyYAML>=6.0.1
+# Optional PyTorch runtime when deploying trained checkpoints (.pt):
+# torch>=2.2.0
+# torchvision>=0.17.0

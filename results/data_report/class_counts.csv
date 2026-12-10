@@ -1,0 +1,37 @@
+task,split,label_unified,count
+brain_mri,test,Glioma,386
+brain_mri,test,Meningioma,398
+brain_mri,test,No Tumor,400
+brain_mri,test,Pituitary Tumor,400
+brain_mri,train,Glioma,1190
+brain_mri,train,Meningioma,1178
+brain_mri,train,No Tumor,1089
+brain_mri,train,Pituitary Tumor,1158
+brain_mri,val,Glioma,210
+brain_mri,val,Meningioma,208
+brain_mri,val,No Tumor,192
+brain_mri,val,Pituitary Tumor,204
+chest_xray,test,COVID-19,536
+chest_xray,test,Normal / No Infiltrate,1327
+chest_xray,test,Pneumonia,902
+chest_xray,train,COVID-19,2503
+chest_xray,train,Normal / No Infiltrate,6195
+chest_xray,train,Pneumonia,4208
+chest_xray,val,COVID-19,531
+chest_xray,val,Normal / No Infiltrate,1328
+chest_xray,val,Pneumonia,902
+chest_xray_external,test,Normal / No Infiltrate,231
+chest_xray_external,test,Pneumonia,387
+chest_xray_external,train,Normal / No Infiltrate,1145
+chest_xray_external,train,Pneumonia,3317
+chest_xray_external,val,Normal / No Infiltrate,203
+chest_xray_external,val,Pneumonia,541
+modality_detector,test,CT,590
+modality_detector,test,MRI,675
+modality_detector,test,X-Ray,675
+modality_detector,train,CT,3220
+modality_detector,train,MRI,3150
+modality_detector,train,X-Ray,3150
+modality_detector,val,CT,690
+modality_detector,val,MRI,675
+modality_detector,val,X-Ray,675

@@ -1,0 +1,312 @@
+{
+  "brain_mri": {
+    "Glioma": {
+      "count": 1786,
+      "datasets": {
+        "03_Brain_Tumors": 1786
+      },
+      "modes": {
+        "RGB": 387,
+        "L": 1399
+      },
+      "width_range": [
+        175,
+        640
+      ],
+      "height_range": [
+        167,
+        665
+      ],
+      "median_size": [
+        512,
+        512
+      ],
+      "border_mean_intensity": 0.0178,
+      "center_mean_intensity": 0.256,
+      "mean_contrast_std": 0.1489
+    },
+    "Meningioma": {
+      "count": 1784,
+      "datasets": {
+        "03_Brain_Tumors": 1784
+      },
+      "modes": {
+        "RGB": 1083,
+        "L": 701
+      },
+      "width_range": [
+        174,
+        1275
+      ],
+      "height_range": [
+        195,
+        1427
+      ],
+      "median_size": [
+        512,
+        512
+      ],
+      "border_mean_intensity": 0.0275,
+      "center_mean_intensity": 0.3102,
+      "mean_contrast_std": 0.1823
+    },
+    "No Tumor": {
+      "count": 1681,
+      "datasets": {
+        "03_Brain_Tumors": 1681
+      },
+      "modes": {
+        "RGB": 1648,
+        "L": 29,
+        "RGBA": 3,
+        "P": 1
+      },
+      "width_range": [
+        150,
+        1375
+      ],
+      "height_range": [
+        168,
+        1446
+      ],
+      "median_size": [
+        227,
+        242
+      ],
+      "border_mean_intensity": 0.0689,
+      "center_mean_intensity": 0.4243,
+      "mean_contrast_std": 0.221
+    },
+    "Pituitary Tumor": {
+      "count": 1762,
+      "datasets": {
+        "03_Brain_Tumors": 1762
+      },
+      "modes": {
+        "L": 930,
+        "RGB": 832
+      },
+      "width_range": [
+        201,
+        1365
+      ],
+      "height_range": [
+        202,
+        1365
+      ],
+      "median_size": [
+        512,
+        512
+      ],
+      "border_mean_intensity": 0.0687,
+      "center_mean_intensity": 0.2714,
+      "mean_contrast_std": 0.1537
+    }
+  },
+  "chest_xray": {
+    "COVID-19": {
+      "count": 3570,
+      "datasets": {
+        "04_COVID_19": 3570
+      },
+      "modes": {
+        "L": 3570
+      },
+      "width_range": [
+        299,
+        299
+      ],
+      "height_range": [
+        299,
+        299
+      ],
+      "median_size": [
+        299,
+        299
+      ],
+      "border_mean_intensity": 0.4469,
+      "center_mean_intensity": 0.5658,
+      "mean_contrast_std": 0.2028
+    },
+    "Normal / No Infiltrate": {
+      "count": 8850,
+      "datasets": {
+        "04_COVID_19": 8850
+      },
+      "modes": {
+        "L": 8850
+      },
+      "width_range": [
+        299,
+        299
+      ],
+      "height_range": [
+        299,
+        299
+      ],
+      "median_size": [
+        299,
+        299
+      ],
+      "border_mean_intensity": 0.3905,
+      "center_mean_intensity": 0.5106,
+      "mean_contrast_std": 0.2457
+    },
+    "Pneumonia": {
+      "count": 6012,
+      "datasets": {
+        "04_COVID_19": 6012
+      },
+      "modes": {
+        "L": 6012
+      },
+      "width_range": [
+        299,
+        299
+      ],
+      "height_range": [
+        299,
+        299
+      ],
+      "median_size": [
+        299,
+        299
+      ],
+      "border_mean_intensity": 0.3744,
+      "center_mean_intensity": 0.5494,
+      "mean_contrast_std": 0.2285
+    }
+  },
+  "chest_xray_external": {
+    "Normal / No Infiltrate": {
+      "count": 1579,
+      "datasets": {
+        "01_Pneumonia": 1579
+      },
+      "modes": {
+        "L": 1579
+      },
+      "width_range": [
+        912,
+        2916
+      ],
+      "height_range": [
+        496,
+        2713
+      ],
+      "median_size": [
+        1654,
+        1323
+      ],
+      "border_mean_intensity": 0.3271,
+      "center_mean_intensity": 0.5518,
+      "mean_contrast_std": 0.2393
+    },
+    "Pneumonia": {
+      "count": 4245,
+      "datasets": {
+        "01_Pneumonia": 4245
+      },
+      "modes": {
+        "L": 3962,
+        "RGB": 283
+      },
+      "width_range": [
+        384,
+        2772
+      ],
+      "height_range": [
+        127,
+        2304
+      ],
+      "median_size": [
+        1160,
+        768
+      ],
+      "border_mean_intensity": 0.3239,
+      "center_mean_intensity": 0.5859,
+      "mean_contrast_std": 0.2204
+    }
+  },
+  "modality_detector": {
+    "CT": {
+      "count": 4500,
+      "datasets": {
+        "02_Lung_Cancer": 3400,
+        "09_Pulmonary_Fibrosis": 1100
+      },
+      "modes": {
+        "L": 3400,
+        "DICOM:CT": 1100
+      },
+      "width_range": [
+        128,
+        1302
+      ],
+      "height_range": [
+        128,
+        1302
+      ],
+      "median_size": [
+        128,
+        128
+      ],
+      "border_mean_intensity": 0.3241,
+      "center_mean_intensity": 0.3671,
+      "mean_contrast_std": 0.226
+    },
+    "MRI": {
+      "count": 4500,
+      "datasets": {
+        "03_Brain_Tumors": 4500
+      },
+      "modes": {
+        "RGB": 2516,
+        "L": 1982,
+        "P": 1,
+        "RGBA": 1
+      },
+      "width_range": [
+        150,
+        1338
+      ],
+      "height_range": [
+        167,
+        1427
+      ],
+      "median_size": [
+        512,
+        512
+      ],
+      "border_mean_intensity": 0.0432,
+      "center_mean_intensity": 0.2923,
+      "mean_contrast_std": 0.1669
+    },
+    "X-Ray": {
+      "count": 4500,
+      "datasets": {
+        "01_Pneumonia": 1066,
+        "04_COVID_19": 3434
+      },
+      "modes": {
+        "L": 4455,
+        "RGB": 45
+      },
+      "width_range": [
+        299,
+        2772
+      ],
+      "height_range": [
+        127,
+        2625
+      ],
+      "median_size": [
+        299,
+        299
+      ],
+      "border_mean_intensity": 0.3681,
+      "center_mean_intensity": 0.5455,
+      "mean_contrast_std": 0.2282
+    }
+  }
+}

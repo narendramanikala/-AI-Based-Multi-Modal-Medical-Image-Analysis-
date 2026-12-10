@@ -1,0 +1,15 @@
+dataset: 02_Lung_Cancer
+modality: CT
+body_part: Chest
+source: LIDC-IDRI Slices (Armato et al., 2011)
+license: CC BY 3.0
+role: modality_detector_only
+patient_id_available: true
+split_provided: false
+label_map:
+  nodule_slice: Lung Cancer
+dropped_classes: []
+notes: >
+  Contains 15,548 128x128 cropped CT nodule patches and 62,192 masks across 875 patients.
+  No benign/malignant or normal labels exist; excluded from CT disease classification to avoid FoV shortcuts.
+  Used as CT source in Modality Detector (patient-level split).

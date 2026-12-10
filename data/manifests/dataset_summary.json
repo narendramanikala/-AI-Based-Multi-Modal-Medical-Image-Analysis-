@@ -1,0 +1,238 @@
+{
+  "datasets": {
+    "01_Pneumonia": {
+      "total_images": 5824,
+      "splits": {
+        "train": {
+          "Normal / No Infiltrate": 1145,
+          "Pneumonia": 3317
+        },
+        "val": {
+          "Normal / No Infiltrate": 203,
+          "Pneumonia": 541
+        },
+        "test": {
+          "Normal / No Infiltrate": 231,
+          "Pneumonia": 387
+        }
+      },
+      "patients": {
+        "train": 2432,
+        "val": 429,
+        "test": 426
+      }
+    },
+    "02_Lung_Cancer": {
+      "total_images": 15544,
+      "splits": {
+        "val": {
+          "Lung Cancer": 2336
+        },
+        "train": {
+          "Lung Cancer": 11009
+        },
+        "test": {
+          "Lung Cancer": 2199
+        }
+      },
+      "patients": {
+        "val": 131,
+        "train": 612,
+        "test": 132
+      }
+    },
+    "03_Brain_Tumors": {
+      "total_images": 7013,
+      "splits": {
+        "train": {
+          "No Tumor": 1089,
+          "Glioma": 1190,
+          "Meningioma": 1178,
+          "Pituitary Tumor": 1158
+        },
+        "val": {
+          "No Tumor": 192,
+          "Glioma": 210,
+          "Meningioma": 208,
+          "Pituitary Tumor": 204
+        },
+        "test": {
+          "No Tumor": 400,
+          "Glioma": 386,
+          "Meningioma": 398,
+          "Pituitary Tumor": 400
+        }
+      },
+      "patients": {}
+    },
+    "04_COVID_19": {
+      "total_images": 18432,
+      "splits": {
+        "train": {
+          "COVID-19": 2503,
+          "Pneumonia": 4208,
+          "Normal / No Infiltrate": 6195
+        },
+        "val": {
+          "COVID-19": 531,
+          "Pneumonia": 902,
+          "Normal / No Infiltrate": 1328
+        },
+        "test": {
+          "COVID-19": 536,
+          "Pneumonia": 902,
+          "Normal / No Infiltrate": 1327
+        }
+      },
+      "patients": {}
+    },
+    "09_Pulmonary_Fibrosis": {
+      "total_images": 17673,
+      "splits": {
+        "train": {
+          "Pulmonary Fibrosis": 13560
+        },
+        "val": {
+          "Pulmonary Fibrosis": 2852
+        },
+        "test": {
+          "Pulmonary Fibrosis": 1261
+        }
+      },
+      "patients": {
+        "train": 68,
+        "val": 12,
+        "test": 5
+      }
+    }
+  },
+  "tasks": {
+    "brain_mri": {
+      "total_images": 7013,
+      "splits": {
+        "train": {
+          "No Tumor": 1089,
+          "Glioma": 1190,
+          "Meningioma": 1178,
+          "Pituitary Tumor": 1158
+        },
+        "val": {
+          "No Tumor": 192,
+          "Glioma": 210,
+          "Meningioma": 208,
+          "Pituitary Tumor": 204
+        },
+        "test": {
+          "No Tumor": 400,
+          "Glioma": 386,
+          "Meningioma": 398,
+          "Pituitary Tumor": 400
+        }
+      }
+    },
+    "chest_xray": {
+      "total_images": 18432,
+      "splits": {
+        "train": {
+          "COVID-19": 2503,
+          "Pneumonia": 4208,
+          "Normal / No Infiltrate": 6195
+        },
+        "val": {
+          "COVID-19": 531,
+          "Pneumonia": 902,
+          "Normal / No Infiltrate": 1328
+        },
+        "test": {
+          "COVID-19": 536,
+          "Pneumonia": 902,
+          "Normal / No Infiltrate": 1327
+        }
+      }
+    },
+    "chest_xray_external": {
+      "total_images": 5824,
+      "splits": {
+        "train": {
+          "Normal / No Infiltrate": 1145,
+          "Pneumonia": 3317
+        },
+        "val": {
+          "Normal / No Infiltrate": 203,
+          "Pneumonia": 541
+        },
+        "test": {
+          "Normal / No Infiltrate": 231,
+          "Pneumonia": 387
+        }
+      }
+    },
+    "modality_detector": {
+      "total_images": 13500,
+      "splits": {
+        "train": {
+          "X-Ray": 3150,
+          "CT": 3220,
+          "MRI": 3150
+        },
+        "val": {
+          "X-Ray": 675,
+          "CT": 690,
+          "MRI": 675
+        },
+        "test": {
+          "X-Ray": 675,
+          "CT": 590,
+          "MRI": 675
+        }
+      }
+    }
+  },
+  "duplicates": {
+    "01_Pneumonia": {
+      "input_count": 5856,
+      "kept_count": 5824,
+      "within_split_duplicates_removed": 32,
+      "cross_split_duplicate_groups": 0,
+      "cross_split_pairs": {},
+      "moved_to_train": 0,
+      "vendor_train_test_colliding_person_ids": 170
+    },
+    "02_Lung_Cancer": {
+      "input_count": 15548,
+      "kept_count": 15544,
+      "within_split_duplicates_removed": 4,
+      "cross_split_duplicate_groups": 0,
+      "cross_split_pairs": {},
+      "moved_to_train": 0
+    },
+    "03_Brain_Tumors": {
+      "input_count": 7200,
+      "kept_count": 7013,
+      "within_split_duplicates_removed": 187,
+      "cross_split_duplicate_groups": 0,
+      "cross_split_pairs": {},
+      "moved_to_train": 0
+    },
+    "04_COVID_19": {
+      "input_count": 18479,
+      "kept_count": 18432,
+      "within_split_duplicates_removed": 29,
+      "cross_split_duplicate_groups": 18,
+      "cross_split_pairs": {
+        "train+val": 11,
+        "test+train": 7
+      },
+      "moved_to_train": 0
+    },
+    "09_Pulmonary_Fibrosis": {
+      "input_count": 17673,
+      "kept_count": 17673,
+      "within_split_duplicates_removed": 0,
+      "cross_split_duplicate_groups": 0,
+      "cross_split_pairs": {},
+      "moved_to_train": 0
+    }
+  },
+  "rejected_count": 8844
+}

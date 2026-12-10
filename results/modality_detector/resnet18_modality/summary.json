@@ -1,0 +1,314 @@
+{
+  "task": "modality_detector",
+  "model": "resnet18_modality",
+  "seeds_completed": [
+    0
+  ],
+  "test_summary": {
+    "accuracy": {
+      "mean": 0.99948,
+      "sd": 0.0
+    },
+    "macro_precision": {
+      "mean": 0.99944,
+      "sd": 0.0
+    },
+    "macro_recall": {
+      "mean": 0.99951,
+      "sd": 0.0
+    },
+    "macro_f1": {
+      "mean": 0.99947,
+      "sd": 0.0
+    },
+    "macro_auc_ovr": {
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    "ece_before_temp": {
+      "mean": 0.02697,
+      "sd": 0.0
+    },
+    "ece_after_temp": {
+      "mean": 0.0007,
+      "sd": 0.0
+    }
+  },
+  "latest_run": {
+    "task": "modality_detector",
+    "model": "resnet18_modality",
+    "architecture": "ResNet18",
+    "seed": 0,
+    "use_clahe": false,
+    "classes": [
+      "X-Ray",
+      "CT",
+      "MRI"
+    ],
+    "split_sizes": {
+      "train": 9520,
+      "val": 2040,
+      "test": 1940,
+      "external_test": 0
+    },
+    "checkpoint_path": "checkpoints\\modality_detector\\resnet18_modality_seed0.pt",
+    "checkpoint_sha256": "fdbf59af2248e36c502214f40c831c16f16aec6cccc8eae3c555a8d65c914835",
+    "date_trained": "2026-12-09T15:43:15.308448+00:00",
+    "training_seconds": 612.6,
+    "val_metrics": {
+      "n_samples": 2040,
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "macro_auc_ovr": 1.0,
+      "ece_before_temp": 0.02776,
+      "ece_after_temp": 0.00032,
+      "temperature": 0.2982,
+      "confusion_matrix": [
+        [
+          675,
+          0,
+          0
+        ],
+        [
+          0,
+          690,
+          0
+        ],
+        [
+          0,
+          0,
+          675
+        ]
+      ],
+      "per_class": {
+        "X-Ray": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 675,
+          "auc_ovr": 1.0
+        },
+        "CT": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 690,
+          "auc_ovr": 1.0
+        },
+        "MRI": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 675,
+          "auc_ovr": 1.0
+        }
+      }
+    },
+    "test_metrics": {
+      "n_samples": 1940,
+      "accuracy": 0.99948,
+      "macro_precision": 0.99944,
+      "macro_recall": 0.99951,
+      "macro_f1": 0.99947,
+      "macro_auc_ovr": 1.0,
+      "ece_before_temp": 0.02697,
+      "ece_after_temp": 0.0007,
+      "temperature": 0.2982,
+      "confusion_matrix": [
+        [
+          675,
+          0,
+          0
+        ],
+        [
+          0,
+          590,
+          0
+        ],
+        [
+          0,
+          1,
+          674
+        ]
+      ],
+      "per_class": {
+        "X-Ray": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 675,
+          "auc_ovr": 1.0
+        },
+        "CT": {
+          "precision": 0.99831,
+          "recall": 1.0,
+          "f1": 0.99915,
+          "support": 590,
+          "auc_ovr": 1.0
+        },
+        "MRI": {
+          "precision": 1.0,
+          "recall": 0.99852,
+          "f1": 0.99926,
+          "support": 675,
+          "auc_ovr": 1.0
+        }
+      }
+    },
+    "external_test_metrics": null,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.19989,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.02021,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.0113,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.0076,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.00568,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.00449,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.00369,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.00313,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.00272,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.00242,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.00217,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.00199,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 13,
+        "train_loss": 0.00183,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 14,
+        "train_loss": 0.00171,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 15,
+        "train_loss": 0.00161,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 16,
+        "train_loss": 0.00153,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 17,
+        "train_loss": 0.00147,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 18,
+        "train_loss": 0.00141,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 19,
+        "train_loss": 0.00137,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 20,
+        "train_loss": 0.00134,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 21,
+        "train_loss": 0.00132,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 22,
+        "train_loss": 0.0013,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 23,
+        "train_loss": 0.00129,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 24,
+        "train_loss": 0.00128,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 25,
+        "train_loss": 0.00128,
+        "val_acc": 1.0,
+        "val_macro_f1": 1.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+task: chest_xray
+manifest: data/manifests/task_chest_xray.csv
+external_test_manifest: data/manifests/task_chest_xray_external.csv
+classes:
+  - Normal / No Infiltrate
+  - Pneumonia
+  - COVID-19
+dropped_classes:
+  - Tuberculosis
+  - Lung Cancer
+  - Pulmonary Fibrosis
+seed_splits: 42
+train_seeds: [0, 1, 2]
+models:
+  densenet121_cxr:
+    architecture: DenseNet121
+    input_size: 224
+    channels: 3
+    normalization: imagenet
+    aspect_preserving_pad: true
+    use_clahe: false # toggled in ablation (--clahe) to compare val macro-F1
+    clahe_clip_limit: 2.0
+    clahe_tile_grid: [8, 8]
+    optimizer: AdamW
+    lr_head: 0.001
+    lr_backbone: 0.0001
+    weight_decay: 0.01
+    scheduler: cosine
+    freeze_epochs: 3
+    epochs: 20
+    batch_size: 32
+    mixed_precision: true
+    early_stopping_patience: 5
+    gradcam_layer: features.denseblock4.denselayer16.conv2
+augmentation:
+  rotation_deg: 10
+  translate_frac: 0.05
+  horizontal_flip_p: 0.0 # Disabled for chest X-ray laterality preservation
+  brightness_contrast_jitter: 0.15
+loss:
+  use_class_weights: true

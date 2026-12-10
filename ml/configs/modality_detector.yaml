@@ -1,0 +1,29 @@
+task: modality_detector
+manifest: data/manifests/task_modality_detector.csv
+classes:
+  - X-Ray
+  - CT
+  - MRI
+samples_per_modality: 4500
+seed_splits: 42
+train_seeds: [0, 1, 2]
+models:
+  resnet18_modality:
+    architecture: ResNet18
+    input_size: 224
+    channels: 3
+    normalization: imagenet
+    optimizer: AdamW
+    lr: 0.0003
+    weight_decay: 0.01
+    scheduler: cosine
+    epochs: 15
+    batch_size: 32
+    mixed_precision: true
+    early_stopping_patience: 4
+    gradcam_layer: layer4.1.conv2
+augmentation:
+  rotation_deg: 10
+  translate_frac: 0.05
+  horizontal_flip_p: 0.5
+  brightness_contrast_jitter: 0.1

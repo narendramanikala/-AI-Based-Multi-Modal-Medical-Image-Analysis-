@@ -1,0 +1,56 @@
+{
+  "brain_mri": {
+    "n_train_total": 4615,
+    "n_sampled": 800,
+    "grayscale_mean": 0.18063,
+    "grayscale_std": 0.19331
+  },
+  "chest_xray": {
+    "n_train_total": 12906,
+    "n_sampled": 800,
+    "grayscale_mean": 0.51221,
+    "grayscale_std": 0.25235
+  },
+  "chest_xray_external": {
+    "n_train_total": 4462,
+    "n_sampled": 800,
+    "grayscale_mean": 0.48619,
+    "grayscale_std": 0.23727
+  },
+  "modality_detector": {
+    "n_train_total": 9520,
+    "n_sampled": 800,
+    "grayscale_mean": 0.34172,
+    "grayscale_std": 0.27821
+  },
+  "01_Pneumonia": {
+    "n_train_total": 4462,
+    "n_sampled": 800,
+    "grayscale_mean": 0.48619,
+    "grayscale_std": 0.23727
+  },
+  "02_Lung_Cancer": {
+    "n_train_total": 11009,
+    "n_sampled": 800,
+    "grayscale_mean": 0.29356,
+    "grayscale_std": 0.23933
+  },
+  "03_Brain_Tumors": {
+    "n_train_total": 4615,
+    "n_sampled": 800,
+    "grayscale_mean": 0.18063,
+    "grayscale_std": 0.19331
+  },
+  "04_COVID_19": {
+    "n_train_total": 12906,
+    "n_sampled": 800,
+    "grayscale_mean": 0.51221,
+    "grayscale_std": 0.25235
+  },
+  "09_Pulmonary_Fibrosis": {
+    "n_train_total": 13560,
+    "n_sampled": 800,
+    "grayscale_mean": 0.53779,
+    "grayscale_std": 0.31491
+  }
+}

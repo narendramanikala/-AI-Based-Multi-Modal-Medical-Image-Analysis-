@@ -1,0 +1,15 @@
+dataset: 09_Pulmonary_Fibrosis
+modality: CT
+body_part: Chest
+source: OSIC Pulmonary Fibrosis Progression (Kaggle / OSIC)
+license: OSIC Competition Research Licence
+role: modality_detector_and_ct_preprocess
+patient_id_available: true
+split_provided: true
+label_map:
+  pulmonary_fibrosis: Pulmonary Fibrosis
+dropped_classes: []
+notes: >
+  All 86 extracted patients have IPF (no healthy control CT class).
+  Used in Modality Detector (CT class, middle/uniform-k slice selection, split by patient)
+  and for DICOM HU windowing validation.

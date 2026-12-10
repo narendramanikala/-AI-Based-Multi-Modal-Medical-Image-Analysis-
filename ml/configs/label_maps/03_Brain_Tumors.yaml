@@ -1,0 +1,18 @@
+dataset: 03_Brain_Tumors
+modality: Brain MRI
+body_part: Brain
+source: Kaggle Brain Tumor MRI Dataset (Nickparvar / Figshare / SARTAJ / Br35H)
+license: Public Academic Benchmark (Figshare / Kaggle)
+role: primary_brain_mri
+patient_id_available: false
+split_provided: true
+label_map:
+  notumor: No Tumor
+  glioma: Glioma
+  meningioma: Meningioma
+  pituitary: Pituitary Tumor
+dropped_classes: []
+notes: >
+  Testing folder is kept untouched as test split (after removing 16 intra-split exact SHA-256 duplicates).
+  Training folder is split stratified 85/15 (seed 42) into train/val after removing 171 intra-split duplicates.
+  Image-level split only (no patient IDs). Datasets 08, 10, 11 are 100% subsets and are dropped.

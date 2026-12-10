@@ -1,0 +1,16 @@
+task: ct_preprocess
+dicom_windowing:
+  lung:
+    center: -600
+    width: 1500
+  mediastinal:
+    center: 40
+    width: 400
+slice_selection:
+  strategy: uniform_k_middle
+  k_slices_per_patient: 16
+  middle_fraction: [0.2, 0.8]
+  notes: >
+    Applies RescaleSlope * pixel + RescaleIntercept when Intercept < 0 (native HU);
+    normalizes secondary captures (RescaleIntercept == 0) via robust percentile clipping.
+    CT disease classifier deferred until multi-class CT cohort with healthy controls is available.

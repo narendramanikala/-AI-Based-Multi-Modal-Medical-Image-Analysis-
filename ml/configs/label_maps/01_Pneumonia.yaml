@@ -1,0 +1,15 @@
+dataset: 01_Pneumonia
+modality: Chest X-Ray
+body_part: Chest
+source: Kermany et al. (2018) / Kaggle Chest X-Ray Pneumonia
+license: CC BY 4.0
+role: external_test_chest_xray
+patient_id_available: true
+split_provided: true
+label_map:
+  NORMAL: Normal / No Infiltrate
+  PNEUMONIA: Pneumonia
+dropped_classes: []
+notes: >
+  Canonical path uses chest_xray/{train,val,test} only (ignoring __MACOSX and nested chest_xray/chest_xray mirror).
+  Held completely out of Chest X-Ray training/val as an independent external test set.

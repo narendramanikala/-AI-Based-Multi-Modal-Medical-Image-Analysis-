@@ -1,0 +1,20 @@
+dataset: 04_COVID_19
+modality: Chest X-Ray
+body_part: Chest
+source: COVID-19 Radiography Database (Chowdhury et al., 2020; Rahman et al., 2021)
+license: Public Research Dataset (BIMCV / RSNA / Kaggle)
+role: primary_chest_xray
+patient_id_available: false
+split_provided: false
+label_map:
+  COVID: COVID-19
+  Lung_Opacity: Pneumonia
+  Normal: Normal / No Infiltrate
+excluded_raw_classes:
+  - Viral Pneumonia
+exclude_kermany_normal_from_idx: 8852
+notes: >
+  Extracted from archive.zip into data/raw_extracted/04_COVID_19/.
+  Viral Pneumonia (1,345) and Normal-8852..10192 (1,341) originate from 01_Pneumonia (Kermany)
+  and are excluded so 01_Pneumonia remains a 100% unseen external test set.
+  Segmentation masks (*/masks) are excluded.

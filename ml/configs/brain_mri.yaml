@@ -1,0 +1,43 @@
+task: brain_mri
+manifest: data/manifests/task_brain_mri.csv
+classes:
+  - No Tumor
+  - Glioma
+  - Meningioma
+  - Pituitary Tumor
+seed_splits: 42
+train_seeds: [0, 1, 2]
+models:
+  alshehri_cnn:
+    architecture: AlShehri5BlockCNN
+    input_size: 125
+    channels: 1
+    normalization: divide_255
+    optimizer: Adamax
+    lr: 0.001
+    batch_size: 8
+    epochs: 50
+    early_stopping: false
+    save_best_val: true
+    gradcam_layer: block5.conv3
+  densenet121_mri:
+    architecture: DenseNet121
+    input_size: 224
+    channels: 3
+    normalization: imagenet
+    optimizer: AdamW
+    lr: 0.0003
+    weight_decay: 0.01
+    scheduler: cosine
+    freeze_epochs: 3
+    epochs: 25
+    batch_size: 32
+    early_stopping_patience: 6
+    gradcam_layer: features.denseblock4.denselayer16.conv2
+augmentation:
+  rotation_deg: 10
+  translate_frac: 0.05
+  horizontal_flip_p: 0.5
+  brightness_contrast_jitter: 0.1
+loss:
+  use_class_weights: true

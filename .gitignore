@@ -1,0 +1,23 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Node & Frontend dependencies (dist/ kept or rebuilt via npm run build)
+frontend/node_modules/
+frontend/.vite/
+
+# Large extracted / raw archives (keep data/manifests/, data/rag_corpus/, results/)
+data/raw_extracted/
+med-multimodal-ai.zip
+docs/datasets/inventory.json
+
+# Runtime logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db
+results/analysis_history.json
